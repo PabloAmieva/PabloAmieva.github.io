@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Practica 5</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<script>
+function setup() {
+  createCanvas(800, 600);
+  background(180, 220, 240);
+
+  // 1. Suelo y carretera.
+  noStroke();
+  fill(100, 155, 95);
+  rect(0, 350, 800, 250);
+
+  fill(115, 115, 110);
+  triangle(300, 350, 500, 350, 750, 600);
+  triangle(300, 350, 50, 600, 750, 600);
+
+  // 2. Edificios.
+  stroke(65, 55, 50);
+  strokeWeight(2);
+  fill(165, 90, 70);
+  rect(35, 170, 210, 210);
+  rect(285, 220, 190, 160);
+  rect(520, 160, 245, 220);
+
+  // Tejados.
+  fill(110, 65, 55);
+  triangle(35, 170, 140, 115, 245, 170);
+  triangle(285, 220, 380, 175, 475, 220);
+  triangle(520, 160, 642, 105, 765, 160);
+
+  // 3. Ventanas.
+  fill(180, 215, 225);
+  rect(60, 200, 35, 35);
+  rect(120, 200, 35, 35);
+  rect(180, 200, 35, 35);
+  rect(60, 260, 35, 35);
+  rect(120, 260, 35, 35);
+  rect(180, 260, 35, 35);
+
+  rect(310, 245, 35, 35);
+  rect(370, 245, 35, 35);
+  rect(430, 245, 30, 35);
+  rect(310, 300, 35, 35);
+  rect(370, 300, 35, 35);
+  rect(430, 300, 30, 35);
+
+  rect(545, 195, 35, 35);
+  rect(605, 195, 35, 35);
+  rect(665, 195, 35, 35);
+  rect(725, 195, 25, 35);
+  rect(545, 255, 35, 35);
+  rect(605, 255, 35, 35);
+  rect(665, 255, 35, 35);
+  rect(725, 255, 25, 35);
+
+  // 4. Paso de peatones.
+  noStroke();
+  fill(240, 238, 220);
+  rect(350, 430, 22, 75);
+  rect(390, 430, 22, 75);
+  rect(430, 430, 22, 75);
+
+  // 5. Coche blanco.
+  stroke(50, 55, 60);
+  strokeWeight(2);
+  fill(215, 220, 220);
+  rect(80, 440, 125, 55, 12);
+  fill(100, 155, 175);
+  rect(105, 415, 75, 30, 8);
+  fill(45, 48, 50);
+  ellipse(110, 495, 30, 30);
+  ellipse(180, 495, 30, 30);
+
+  // Coche rojo.
+  fill(180, 55, 45);
+  rect(575, 465, 130, 50, 12);
+  fill(100, 155, 175);
+  rect(600, 440, 80, 30, 8);
+  fill(45, 48, 50);
+  ellipse(605, 515, 30, 30);
+  ellipse(680, 515, 30, 30);
+
+  // 6. Fuente y banco.
+  noStroke();
+  fill(155, 155, 145);
+  ellipse(255, 400, 110, 25);
+  fill(125, 185, 205);
+  ellipse(255, 393, 65, 15);
+  fill(150, 150, 140);
+  rect(247, 360, 16, 35);
+  ellipse(255, 360, 35, 12);
+
+  fill(90, 65, 45);
+  rect(35, 405, 55, 8);
+  rect(35, 413, 5, 15);
+  rect(85, 413, 5, 15);
+
+  // 7. Farola.
+  stroke(55, 60, 60);
+  strokeWeight(4);
+  line(270, 110, 270, 370);
+  line(270, 110, 290, 95);
+  noStroke();
+  fill(245, 225, 150);
+  ellipse(292, 94, 28, 14);
+
+  // 8. Sol y nubes.
+  fill(255, 215, 100);
+  ellipse(700, 65, 65, 65);
+  fill(250, 250, 250);
+  ellipse(90, 75, 65, 30);
+  ellipse(120, 65, 55, 40);
+  ellipse(150, 77, 60, 28);
+
+
+}
+</script>
+</body>
+</html>

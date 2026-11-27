@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Práctica 4 - Mi carita</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+
+<script>
+function setup() {
+
+  // Crear lienzo de 400 x 400
+  createCanvas(400, 400);
+
+  // Fondo blanco
+  background(255);
+
+  // Cabeza: circunferencia sin relleno
+  noFill();
+  stroke(0);
+  strokeWeight(3);
+  circle(200, 200, 280);
+
+  // Ojos: dos círculos negros
+  noStroke();
+  fill(0);
+  circle(145, 160, 25);
+  circle(255, 160, 25);
+
+  // Mejillas: dos elipses rosas
+  noStroke();
+  fill(255, 170, 180);
+  ellipse(125, 220, 35, 20);
+  ellipse(275, 220, 35, 20);
+
+  // Boca: sonrisa con un arco
+  noFill();
+  stroke(0);
+  strokeWeight(5);
+  arc(200, 255, 130, 90, 0, PI);
+
+}
+</script>
+
+</body>
+</html>
